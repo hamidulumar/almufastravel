@@ -1,0 +1,23 @@
+{
+  "name": "AL-MUFAS Travel",
+  "short_name": "AL-MUFAS Travel",
+  "start_url": "https://www.almufastravel.com",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "description": "AL-MUFAS TRAVEL: Paket Umroh & Haji amanah se-Indonesia. Pelayanan premium, bimbingan sesuai Sunnah. Cek promo terbaru & konsultasi gratis disini.",
+  "icons": [
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzZOJhixxNQPoLVNvvjLJQTtg71RGTdNQtwHI1XcCHKhbxoVZJRa8nortPYe1phYSRgky3iZ9gro6aZaqtq9dBVFpL5Yw8_GwIh6MZcewJvEblE-vXcXApW-zldvG_ZDGbXJU8CTc5nULlO6pzqMd1aLm-ITCrAqgIXeAI_JDhYY3E9DbYGac7dMbUlGVu/s16000/1000983074.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzZOJhixxNQPoLVNvvjLJQTtg71RGTdNQtwHI1XcCHKhbxoVZJRa8nortPYe1phYSRgky3iZ9gro6aZaqtq9dBVFpL5Yw8_GwIh6MZcewJvEblE-vXcXApW-zldvG_ZDGbXJU8CTc5nULlO6pzqMd1aLm-ITCrAqgIXeAI_JDhYY3E9DbYGac7dMbUlGVu/s16000/1000983074.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
