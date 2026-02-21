@@ -1,7 +1,7 @@
 {
   "name": "AL-MUFAS Travel",
   "short_name": "AL-MUFAS Travel",
-  "start_url": "https://www.almufastravel.com",
+  "start_url": "https://www.almufastravel.com/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#ffffff",
